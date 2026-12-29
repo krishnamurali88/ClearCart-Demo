@@ -1,0 +1,8 @@
+langchain==0.3.27
+langchain-openai==0.3.33
+langchain-community==0.3.24
+faiss-cpu
+streamlit
+pypdf
+crewai==0.203.2
+crewai_tools==0.76.0

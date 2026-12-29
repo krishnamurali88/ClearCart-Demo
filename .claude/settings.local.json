@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"D:\\\\pythonProject\\\\iitm-pravarthak-practices\\\\week_21\\\\Capstone project\" && .\\\\.venv\\\\Scripts\\\\python.exe -m pytest -q 2>&1)",
+      "Bash(cd \"D:/pythonProject/iitm-pravarthak-practices/week_21/Capstone project\" && python -m pytest -q 2>&1)",
+      "Bash(cd \"D:/pythonProject/iitm-pravarthak-practices/week_21/Capstone project\" && \".venv/Scripts/pytest.exe\" -q 2>&1)",
+      "Bash(cd \"D:/pythonProject/iitm-pravarthak-practices/week_21/Capstone project\" && \".venv/Scripts/python.exe\" -m pip install -e \".[dev]\" -q 2>&1)",
+      "Bash(cd \"D:/pythonProject/iitm-pravarthak-practices/week_21/Capstone project\" && \".venv/Scripts/python.exe\" -m support_agent.package --name \"Muralikrishna_Maiya_KR\" 2>&1)",
+      "Bash(cd \"D:/pythonProject/iitm-pravarthak-practices/week_21/Capstone project\" && \".venv/Scripts/python.exe\" -c \"\nfrom zipfile import ZipFile\nwith ZipFile\\('dist/Capstone_Project_Muralikrishna_Maiya_KR.zip'\\) as z:\n    names = sorted\\(z.namelist\\(\\)\\)\n    for n in names:\n        print\\(n\\)\nprint\\(\\)\nprint\\(f'Total files: {len\\(names\\)}'\\)\n\" 2>&1)"
+    ]
+  }
+}
